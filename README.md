@@ -20,15 +20,15 @@ FastAPI · SQLite · Pillow · NumPy · Vanilla JS · Chart.js
     <td><img src="assets/screenshots/agro-scan-scan-result.webp" width="420" alt="Scan result showing the original photo beside a stress heatmap, metrics and recommendations" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
 ---
 
-## Web Demo
+## Live link
 
-[Open the web demo](https://fw-global-orpin.vercel.app/demos/agro-scan/index.html) to try it in the browser.
+[Open AgroScan](https://fw-global-orpin.vercel.app/demos/agro-scan/index.html) to try it in the browser.
 
 ## Product at a Glance
 
@@ -77,12 +77,12 @@ One FastAPI service serves a REST API and a static single-page frontend. An anal
 - Every number is computed from pixels with documented thresholds; the method is printed on each result
 - Yellow and brown are shares of detected leaf area, and near-empty frames are rejected rather than scored
 - Recommendations store the measured value that triggered them
-- Seeded demo data goes through the real pipeline, so charts and alerts are genuine outputs
+- Seeded sample data goes through the real pipeline, so charts and alerts are genuine outputs
 - Heatmaps are smoothed and blended for readability
 
 ## Scope
 
-This is a **reference implementation** with **colour-based analysis**. It has **no machine-learning model and no disease classifier**, and it is not a disease diagnosis; the footer says so on every page. Scores, heatmaps, recommendations and alerts are real computed outputs from rule-based logic. Thresholds were tuned on synthetic imagery and are not validated on real field photos. The demo build runs on seeded fictional data and has no authentication.
+This is a **reference implementation** with **colour-based analysis**. It has **no machine-learning model and no disease classifier**, and it is not a disease diagnosis; the footer says so on every page. Scores, heatmaps, recommendations and alerts are real computed outputs from rule-based logic. Thresholds were tuned on synthetic imagery and are not validated on real field photos. The local build runs on seeded fictional data and has no authentication.
 
 The original project folder this was named after contained only empty placeholder files; this app is a new build.
 

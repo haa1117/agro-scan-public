@@ -17,8 +17,8 @@ Growers and agronomy teams who want a quick, explainable read of canopy colour o
 - **Alerts.** Raised automatically for warning and critical rules; can be acknowledged.
 - **CSV export** of scans with metrics and top recommendation.
 
-## Demo data
-The demo build runs on seeded fictional data: 3 farms, 8 fields and 60 scans. The seeded images are synthetic leaf and canopy images drawn with Pillow and analysed by the same pipeline an upload goes through.
+## Sample data
+The local build runs on seeded fictional data: 3 farms, 8 fields and 60 scans. The seeded images are synthetic leaf and canopy images drawn with Pillow and analysed by the same pipeline an upload goes through.
 
 ## Not included
 Disease or pest identification, yield prediction, drone or satellite imagery, user accounts, multi-user roles and notifications.

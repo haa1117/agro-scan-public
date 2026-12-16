@@ -12,7 +12,7 @@ Build an explainable crop-scanning app that is honest about what it measures. Th
 
 **Recommendations.** Transparent rules on the measured values (brown at 4% and 10%, yellow at 10% and 25%, low canopy cover, a score drop of 12 or more). Each output carries a "because" line with the value that fired it.
 
-**Demo data.** Synthetic canopy images are drawn with Pillow: leaf shapes, soil gaps and a per-field stress trajectory over about 12 weeks. They go through the production pipeline, so the dashboards are driven by computed results.
+**Sample data.** Synthetic canopy images are drawn with Pillow: leaf shapes, soil gaps and a per-field stress trajectory over about 12 weeks. They go through the production pipeline, so the dashboards are driven by computed results.
 
 ## Stack
 Python, FastAPI, Uvicorn, SQLite, Pillow, NumPy; vanilla JavaScript, Chart.js, custom CSS.

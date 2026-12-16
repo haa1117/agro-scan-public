@@ -3,7 +3,7 @@
 ## 1. Being honest about "AI"
 Crop-scanning products tend to imply a trained classifier. This build uses colour thresholds and rules only, and says so: the footer on every page, the method note on each result and the rule reason on each recommendation.
 
-## 2. Meaningful demo data without real photos
+## 2. Meaningful sample data without real photos
 Synthetic images had to look plausible and produce a spread of results. A Pillow generator draws overlapping leaf shapes and applies a stress parameter that shifts hue from green through yellow to brown, with local variation. Each field follows a trajectory (steady healthy, gradual decline, recovery) so trend charts and alerts tell a coherent story.
 
 ## 3. Avoiding misleading percentages

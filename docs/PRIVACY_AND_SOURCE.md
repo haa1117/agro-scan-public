@@ -6,14 +6,14 @@ A portfolio showcase for a custom application. It describes the engineering; it 
 ## Published
 - Written descriptions of architecture, decisions and limits
 - An original diagram
-- Screenshots of a local build running on fictional demo data
+- Screenshots of a local build running on fictional sample data
 
 ## Not published
 - Application source code
 - Local databases and uploaded or generated media
 - Environment files and any configuration
 
-## Demo data
+## Sample data
 All farms, owners, fields and scans are fictional. Scan images are synthetic, generated programmatically; no real photos or personal data are used.
 
 ## Third-party assets
