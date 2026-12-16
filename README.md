@@ -26,6 +26,10 @@ FastAPI · SQLite · Pillow · NumPy · Vanilla JS · Chart.js
 
 ---
 
+## Web Demo
+
+[Open the web demo](https://fw-global-orpin.vercel.app/demos/agro-scan/index.html) to try it in the browser.
+
 ## Product at a Glance
 
 | | |
@@ -76,7 +80,7 @@ One FastAPI service serves a REST API and a static single-page frontend. An anal
 - Seeded demo data goes through the real pipeline, so charts and alerts are genuine outputs
 - Heatmaps are smoothed and blended for readability
 
-## Status & Scope
+## Scope
 
 This is a **reference implementation** with **colour-based analysis**. It has **no machine-learning model and no disease classifier**, and it is not a disease diagnosis; the footer says so on every page. Scores, heatmaps, recommendations and alerts are real computed outputs from rule-based logic. Thresholds were tuned on synthetic imagery and are not validated on real field photos. The demo build runs on seeded fictional data and has no authentication.
 
